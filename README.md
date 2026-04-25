@@ -101,21 +101,27 @@ baseURL: "http://localhost:5095/api"
 
 ```
 src/
-├── components/
-│   ├── ProductCard.jsx
-│   ├── ProductModal.jsx
-│   ├── CategoryCard.jsx
-│   └── CategoryModal.jsx
+├── Components/
+│   ├── Category/
+│   │   ├── CategoryCard.jsx
+│   │   └── CategoryModal.jsx
+│   │
+│   └── Product/
+│       ├── ProductCard.jsx
+│       └── ProductModal.jsx
 │
 ├── pages/
 │   ├── Products.jsx
 │   └── Categories.jsx
 │
 ├── services/
-│   └── ProductsApi.js
+│   └── ProductsApi.jsx
+│
+├── assets/
 │
 ├── App.jsx
-└── main.jsx
+├── main.jsx
+└── index.css
 ```
 
 ---
