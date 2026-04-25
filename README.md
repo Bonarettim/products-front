@@ -1,16 +1,160 @@
-# React + Vite
+# 🛍️ Products Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interface web desenvolvida em **React + Vite** para gerenciamento de produtos e categorias.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Tecnologias utilizadas
 
-## React Compiler
+* React
+* Vite
+* Axios
+* JavaScript (ES6+)
+* CSS (inline styles)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📦 Funcionalidades
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Listagem de produtos
+* Paginação
+* Busca por nome
+* CRUD completo de produtos
+* CRUD completo de categorias
+* Modal para criação e edição
+* Integração com API em .NET
+
+---
+
+## ⚙️ Pré-requisitos
+
+Antes de rodar o projeto, você precisa ter instalado:
+
+* [Node.js](https://nodejs.org/) (versão 18+ recomendada)
+* npm ou yarn
+* Git
+
+---
+
+## 🔧 Instalação
+
+### 1. Clonar o repositório
+
+```bash
+git clone https://github.com/Bonarettim/products-front.git
+cd products-front
+```
+
+---
+
+### 2. Instalar dependências
+
+```bash
+npm install
+```
+
+ou
+
+```bash
+yarn
+```
+
+---
+
+### 3. Rodar o projeto
+
+```bash
+npm run dev
+```
+
+---
+
+## 🌐 Acessando a aplicação
+
+Após rodar, acesse:
+
+```bash
+http://localhost:5173
+```
+
+---
+
+## 🔌 Configuração da API
+
+O projeto consome uma API backend em .NET.
+
+Verifique o arquivo:
+
+```
+src/services/ProductsApi.js
+```
+
+E configure a baseURL:
+
+```js
+baseURL: "http://localhost:5095/api"
+```
+
+---
+
+## 📌 Estrutura do projeto
+
+```
+src/
+├── components/
+│   ├── ProductCard.jsx
+│   ├── ProductModal.jsx
+│   ├── CategoryCard.jsx
+│   └── CategoryModal.jsx
+│
+├── pages/
+│   ├── Products.jsx
+│   └── Categories.jsx
+│
+├── services/
+│   └── ProductsApi.js
+│
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+## 🧠 Funcionalidades importantes
+
+### 🔍 Busca
+
+Permite buscar produtos e categorias por nome.
+
+### 📄 Paginação
+
+Controla a quantidade de itens por página.
+
+### 🧩 Modais
+
+* Criar produto
+* Editar produto
+* Criar categoria
+* Editar categoria
+
+---
+
+## ⚠️ Observações
+
+* A API backend deve estar rodando para o frontend funcionar corretamente
+* Certifique-se de que o CORS está configurado no backend
+
+---
+
+## ▶️ Melhorias futuras
+
+* UI com Material UI ou Bootstrap
+* Feedback visual de erro (em vez de alert)
+* Loading states mais elaborados
+* Deploy (Vercel)
+
+---
+
+## 👨‍💻 Autor
+
+Matheus Bonaretti
